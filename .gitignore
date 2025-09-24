@@ -1,0 +1,13 @@
+# Secrets
+evwc-config.php
+
+# Build & vendors
+/vendor/
+/node_modules/
+
+# OS/IDE junk
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
